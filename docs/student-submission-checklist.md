@@ -3,7 +3,7 @@
 - [ ] GitHub repository URL containing `cloudformation.yaml` and `.github/workflows/deploy.yml`.
 - [ ] Screenshot: successful GitHub Actions workflow (the green check and steps).
 - [ ] Screenshot: CloudFormation stack `bongodev-github-iac-dev` in `CREATE_COMPLETE` or `UPDATE_COMPLETE`.
-- [ ] Screenshot: Ubuntu EC2 instance and tags (hide sensitive IDs if sharing publicly).
+- [ ] Screenshot: Ubuntu EC2 instance and tags (hide sensitive IDs if sharing publicly)
 - [ ] Screenshot: Nginx website reading `Hello from bongoDev!` and `Environment: dev`.
 - [ ] GitHub commit URL where the EC2 `Course` tag is modified and automatically deployed.
 - [ ] Screenshot: CloudFormation event/update or new EC2 tag after second push.
